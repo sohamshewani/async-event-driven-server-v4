@@ -1,0 +1,14 @@
+#include <kebab-case-system-name.hpp>
+
+int main(int argc, char *argv[]) {
+    // Initialize the system
+    KebabCaseSystemName::initialize();
+
+    // Start the event loop
+    KebabCaseSystemName::eventLoop().run();
+
+    // Clean up
+    KebabCaseSystemName::shutdown();
+
+    return 0;
+}

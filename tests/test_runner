@@ -1,0 +1,12 @@
+#!/bin/bash
+
+# This script runs the test suite for the async-event-driven-server in C++.
+
+# Navigate to the project directory
+cd $(dirname $0)/..
+
+# Run unit tests
+make check
+
+# Run integration tests
+make test_integration
